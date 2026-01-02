@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  outline: none;
+  border: none;
+  direction: rtl;
+}
+body {
+  background-color: rgb(12, 11, 15);
+}
+
+.iconButton:hover {
+  background-color: rgba(0, 0, 0, 0.4) !important;
+  box-shadow: 0 7px 7px rgba(0, 0, 0, 0.4); 
+}
+
+.todoDiv {
+  transition: all 0.2s;
+}
+
+.todoDiv:hover {
+  padding-top: 20px !important;
+  padding-bottom: 20px !important;
+  box-shadow: 0 7px 7px rgba(0, 0, 0, 0.4);
+}
+
+.UpdateDialog {
+  width: 550px !important;
+}
+
+/* ==== FONTS ==== */
+@font-face {
+  font-family: Alexandria;
+  src: url("/public/fonts/Alexandria-Black.ttf");
+  font-weight: 900;
+}
+@font-face {
+  font-family: Alexandria;
+  src: url("/public/fonts/Alexandria-SemiBold.ttf");
+  font-weight: 600;
+}
+@font-face {
+  font-family: Alexandria;
+  src: url("/public/fonts/Alexandria-Regular.ttf");
+  font-weight: 400;
+}
+@font-face {
+  font-family: Alexandria;
+  src: url("/public/fonts/Alexandria-Light.ttf");
+  font-weight: 300;
+}
+@font-face {
+  font-family: Alexandria;
+  src: url("/public/fonts/Alexandria-Thin.ttf");
+  font-weight: 100;
+}
+/* ==== // FONTS // ==== */
